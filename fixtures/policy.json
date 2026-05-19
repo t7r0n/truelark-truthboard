@@ -1,0 +1,18 @@
+{
+  "company": "Weave Communications",
+  "repo": "truelark-truthboard",
+  "metrics": [
+    "truelark_coverage",
+    "agentic_risk",
+    "handles_precision",
+    "scheduling_latency"
+  ],
+  "failure_modes": [
+    "truelark_drift",
+    "agentic_gap",
+    "handles_misroute",
+    "scheduling_blindspot"
+  ],
+  "minimum_cases": 144,
+  "requires_evidence_markers": true
+}

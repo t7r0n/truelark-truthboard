@@ -1,0 +1,82 @@
+{
+  "company": "Weave Communications",
+  "repo": "truelark-truthboard",
+  "cases": 144,
+  "status_counts": {
+    "pass": 111,
+    "review": 19,
+    "block": 14
+  },
+  "clusters": [
+    {
+      "scenario": "agentic gap",
+      "cases": 24,
+      "blocks": 3,
+      "reviews": 2,
+      "mean_severity": 3.333,
+      "mean_score": 0.5344,
+      "top_evidence_id": "ev_0077",
+      "recommended_action": "block release until replay is understood"
+    },
+    {
+      "scenario": "agentic reviewer handoff",
+      "cases": 24,
+      "blocks": 2,
+      "reviews": 4,
+      "mean_severity": 2.583,
+      "mean_score": 0.4122,
+      "top_evidence_id": "ev_0055",
+      "recommended_action": "block release until replay is understood"
+    },
+    {
+      "scenario": "handles failure replay",
+      "cases": 24,
+      "blocks": 2,
+      "reviews": 4,
+      "mean_severity": 3.333,
+      "mean_score": 0.5527,
+      "top_evidence_id": "ev_0110",
+      "recommended_action": "block release until replay is understood"
+    },
+    {
+      "scenario": "scheduling policy boundary",
+      "cases": 24,
+      "blocks": 2,
+      "reviews": 3,
+      "mean_severity": 1.708,
+      "mean_score": 0.2682,
+      "top_evidence_id": "ev_0099",
+      "recommended_action": "block release until replay is understood"
+    },
+    {
+      "scenario": "truelark drift",
+      "cases": 24,
+      "blocks": 2,
+      "reviews": 3,
+      "mean_severity": 2.5,
+      "mean_score": 0.3672,
+      "top_evidence_id": "ev_0022",
+      "recommended_action": "block release until replay is understood"
+    },
+    {
+      "scenario": "truelark evidence recall",
+      "cases": 24,
+      "blocks": 3,
+      "reviews": 3,
+      "mean_severity": 1.875,
+      "mean_score": 0.302,
+      "top_evidence_id": "ev_0132",
+      "recommended_action": "block release until replay is understood"
+    }
+  ],
+  "highest_risk": {
+    "scenario": "agentic gap",
+    "cases": 24,
+    "blocks": 3,
+    "reviews": 2,
+    "mean_severity": 3.333,
+    "mean_score": 0.5344,
+    "top_evidence_id": "ev_0077",
+    "recommended_action": "block release until replay is understood"
+  }
+}
