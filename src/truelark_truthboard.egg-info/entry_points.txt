@@ -1,2 +1,0 @@
-[console_scripts]
-truelark-truthboard = truelark_truthboard.cli:main
