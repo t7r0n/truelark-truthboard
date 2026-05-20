@@ -2,19 +2,39 @@
 
 A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcripts to score every agentic answer against ground truth - with fault injection, drift detection and a public style leaderboard per practice.
 
-## Why This Exists
+![Truelark Truthboard working dashboard](outputs/project_working.svg)
 
-TrueLark's agentic AI now handles scheduling, rescheduling and after hours bookings via SMS and web chat for Weave's 27,000+ practices (Weave x TrueLark page). The Principal SWE job spec is explicit that voice, text and email must converge on the new RAG platform (Ashby).
+## Why it exists
 
-## What It Builds
+TrueLark's agentic AI now handles scheduling, rescheduling and after hours bookings via SMS and web chat for Weave's 27,000+ practices (Weave x TrueLark page).
 
-- Replays synthetic `truelark` and `agentic` cases against the project's evidence rules.
-- Scores `truelark_coverage`, `agentic_risk`, and `handles_precision` so regressions are visible in CSV and JSON.
-- Plants `truelark drift` and `agentic gap` failures as negative controls.
-- Writes citation-locked decision claims; unsupported claims fail verification.
-- Exports a review dashboard and demo pack for `truelark-truthboard` without hosted services.
+Most internal demos stop at a pretty chart. This repository is built around the harder part: a repeatable path from fixture, to failure, to evidence, to the operator action a serious team would actually trust.
 
-## Local Run
+## What is inside
+
+- A deterministic replay harness tuned around truelark, agentic, and handles.
+- Company-specific strategy code in `src/truelark_truthboard/strategy.py`, not just README-level customization.
+- Citation-locked reports where every decision claim has to point back to a generated evidence ID.
+- Two visual artifacts generated from the latest run: `outputs/project_working.svg` and `outputs/evidence_map.svg`.
+- A portable demo pack with JSON, CSV, Markdown, HTML, SVG, and benchmark artifacts.
+
+![Truelark Truthboard evidence map](outputs/evidence_map.svg)
+
+## Signals it measures
+
+- `truelark coverage`
+- `agentic risk`
+- `handles precision`
+- `scheduling latency`
+
+## Failure modes it plants
+
+- truelark drift
+- agentic gap
+- handles misroute
+- scheduling blindspot
+
+## Run it locally
 
 ```bash
 uv sync
@@ -23,16 +43,14 @@ uv run pytest -q
 uv run ruff check .
 ```
 
-## Outputs
+## Outputs worth opening
 
-- `outputs/analysis.json`
-- `outputs/scenario_report.csv`
-- `outputs/decision_report.md`
-- `outputs/evidence_packet.md`
-- `outputs/domain_rubric.json`
-- `outputs/failure_matrix.md`
-- `outputs/trace_graph.mmd`
 - `outputs/dashboard.html`
+- `outputs/project_working.svg`
+- `outputs/evidence_map.svg`
+- `outputs/operator_brief.md`
+- `outputs/decision_report.md`
+- `outputs/strategy_model.json`
 - `outputs/demo_pack.zip`
 
 ## Sources
@@ -49,4 +67,4 @@ uv run ruff check .
 
 ## Boundary
 
-This repository uses synthetic fixtures only. It has no credentials, no customer data, no outreach data, and no dependency on a hosted API.
+Everything runs locally against synthetic fixtures. There are no credentials, no customer records, no outreach files, and no hosted API dependency.

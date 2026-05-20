@@ -1,0 +1,69 @@
+{
+  "company": "Weave Communications",
+  "repo": "truelark-truthboard",
+  "terms": [
+    "truelark",
+    "agentic",
+    "handles",
+    "scheduling",
+    "rescheduling",
+    "after",
+    "hours",
+    "bookings"
+  ],
+  "metrics": [
+    "truelark_coverage",
+    "agentic_risk",
+    "handles_precision",
+    "scheduling_latency"
+  ],
+  "failure_modes": [
+    "truelark_drift",
+    "agentic_gap",
+    "handles_misroute",
+    "scheduling_blindspot"
+  ],
+  "evidence_density": 18.75,
+  "pressure_index": 0.3167,
+  "blocked_share": 0.0972,
+  "review_share": 0.1319,
+  "top_leverage_points": [
+    {
+      "rank": 1,
+      "scenario": "truelark evidence replay",
+      "metric": "truelark_coverage",
+      "failure_mode": "truelark_drift",
+      "evidence": "ev_0000",
+      "operator_action": "block release until cited evidence is regenerated",
+      "severity": 2.611
+    },
+    {
+      "rank": 2,
+      "scenario": "scheduling operator packet",
+      "metric": "agentic_risk",
+      "failure_mode": "agentic_gap",
+      "evidence": "ev_0143",
+      "operator_action": "accept only if decision claims cite fixture evidence",
+      "severity": 2.556
+    },
+    {
+      "rank": 3,
+      "scenario": "handles regression harness",
+      "metric": "handles_precision",
+      "failure_mode": "handles_misroute",
+      "evidence": "ev_0022",
+      "operator_action": "open a regression issue with trace and benchmark delta",
+      "severity": 2.528
+    },
+    {
+      "rank": 4,
+      "scenario": "agentic boundary probe",
+      "metric": "scheduling_latency",
+      "failure_mode": "scheduling_blindspot",
+      "evidence": "ev_0077",
+      "operator_action": "route to reviewer with evidence packet",
+      "severity": 2.528
+    }
+  ],
+  "readout": "Weave Communications gets a local, deterministic pressure test around truelark, agentic, and handles. The useful part is not the dashboard; it is the repeatable evidence path from fixture to failure to operator action."
+}
