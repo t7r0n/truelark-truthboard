@@ -1,7 +1,5 @@
 scenario,cases,blocks,reviews,mean_severity,mean_score,top_evidence_id,recommended_action
-agentic gap,24,3,2,3.333,0.5344,ev_0077,block release until replay is understood
-agentic reviewer handoff,24,2,4,2.583,0.4122,ev_0055,block release until replay is understood
-handles failure replay,24,2,4,3.333,0.5527,ev_0110,block release until replay is understood
-scheduling policy boundary,24,2,3,1.708,0.2682,ev_0099,block release until replay is understood
-truelark drift,24,2,3,2.5,0.3672,ev_0022,block release until replay is understood
-truelark evidence recall,24,3,3,1.875,0.302,ev_0132,block release until replay is understood
+agentic boundary probe,36,3,4,2.528,0.3922,ev_0077,route to reviewer with evidence packet
+handles regression harness,36,3,5,2.528,0.4063,ev_0022,open a regression issue with trace and benchmark delta
+scheduling operator packet,36,4,5,2.556,0.4092,ev_0143,accept only if decision claims cite fixture evidence
+truelark evidence replay,36,4,5,2.611,0.4053,ev_0000,block release until cited evidence is regenerated
