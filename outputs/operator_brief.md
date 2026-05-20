@@ -1,6 +1,6 @@
 # Operator Brief: Weave Communications
 
-Weave Communications gets a local, deterministic pressure test around truelark, agentic, and handles. The useful part is not the dashboard; it is the repeatable evidence path from fixture to failure to operator action.
+Weave Communications gets a local, deterministic pressure test around truelark, agentic, and handles. The useful part is the repeatable evidence path from fixture to failure to operator action.
 
 ## Highest-leverage checks
 
