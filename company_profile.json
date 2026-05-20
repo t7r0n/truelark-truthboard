@@ -6,7 +6,7 @@
   "cli": "truelark-truthboard",
   "title": "Truelark Truthboard",
   "problem": "TrueLark's agentic AI now handles scheduling, rescheduling and after hours bookings via SMS and web chat for Weave's 27,000+ practices (Weave x TrueLark page). The Principal SWE job spec is explicit that voice, text and email must converge on the new RAG platform (Ashby).",
-  "direction": "A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcripts to score every agentic answer against ground truth - with fault injection, drift detection and a public style leaderboard per practice.",
+  "direction": "A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcripts to score every agentic answer against ground truth \u2014 with fault injection, drift detection and a public style leaderboard per practice.",
   "why": "TrueLark + Call Intelligence + the new AI Platform job spec all point at one thing the post IPO board is anxious about: AI feature safety and ROI. The harness is the substrate that makes both measurable. A live fault injection on a realistic practice that drops fleet recall from 0.81 to 0.",
   "terms": [
     "truelark",

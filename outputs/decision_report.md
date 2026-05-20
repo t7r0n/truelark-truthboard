@@ -1,6 +1,6 @@
 # Decision Report: Truelark Truthboard
 
-A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcripts to score every agentic answer against ground truth - with fault injection, drift detection and a public style leaderboard per practice.
+A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcripts to score every agentic answer against ground truth — with fault injection, drift detection and a public style leaderboard per practice.
 
 ## Evidence-Grounded Findings
 
