@@ -1,7 +1,7 @@
 [project]
-name = "truelark-truthboard"
+name = "practice-agent-truthboard"
 version = "0.1.0"
-description = "A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcrip"
+description = "Local grounding evaluation for practice-agent scheduling and communication workflows."
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [
@@ -10,7 +10,7 @@ authors = [
 dependencies = []
 
 [project.scripts]
-truelark-truthboard = "truelark_truthboard.cli:main"
+practice-agent-truthboard = "practice_agent_truthboard.cli:main"
 
 [dependency-groups]
 dev = [

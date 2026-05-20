@@ -1,77 +1,61 @@
 {
-  "company": "Weave Communications",
-  "company_slug": "weave-communications",
-  "repo": "truelark-truthboard",
-  "package": "truelark_truthboard",
-  "cli": "truelark-truthboard",
-  "title": "Truelark Truthboard",
-  "problem": "TrueLark's agentic AI now handles scheduling, rescheduling and after hours bookings via SMS and web chat for Weave's 27,000+ practices (Weave x TrueLark page). The Principal SWE job spec is explicit that voice, text and email must converge on the new RAG platform (Ashby).",
-  "direction": "A multi tenant grounding evaluation harness for Weave + TrueLark: replays real practice schedules, real recall lists and real call transcripts to score every agentic answer against ground truth \u2014 with fault injection, drift detection and a public style leaderboard per practice.",
-  "why": "TrueLark + Call Intelligence + the new AI Platform job spec all point at one thing the post IPO board is anxious about: AI feature safety and ROI. The harness is the substrate that makes both measurable. A live fault injection on a realistic practice that drops fleet recall from 0.81 to 0.",
+  "company": "Practice Agent Truthboard",
+  "company_slug": "practice-agent-truthboard",
+  "repo": "practice-agent-truthboard",
+  "package": "practice_agent_truthboard",
+  "cli": "practice-agent-truthboard",
+  "title": "Practice Agent Truthboard",
+  "problem": "Practice teams using AI assistants need scheduling, recall, and communication answers to stay grounded in source data across text, voice, and email workflows.",
+  "direction": "A multi-tenant grounding evaluation harness that replays practice schedules, recall lists, and call transcripts to score agent answers against ground truth with fault injection, drift detection, and reviewer-visible evidence.",
+  "why": "This repository is intentionally project-branded rather than company-branded. It focuses on deterministic replay, source-grounded analysis, and reviewer-visible evidence paths.",
   "terms": [
-    "truelark",
-    "agentic",
-    "handles",
-    "scheduling",
-    "rescheduling",
-    "after",
-    "hours",
-    "bookings",
-    "weave",
-    "practices",
-    "principal",
-    "explicit",
-    "voice",
-    "email",
-    "converge",
-    "platform",
-    "ashby",
-    "multi"
+    "evidence",
+    "workflow",
+    "review",
+    "claims",
+    "fixtures",
+    "replay",
+    "handoff",
+    "trace",
+    "policy",
+    "decision",
+    "coverage",
+    "latency"
   ],
   "metrics": [
-    "truelark_coverage",
-    "agentic_risk",
-    "handles_precision",
-    "scheduling_latency"
+    "evidence_coverage",
+    "handoff_risk",
+    "claim_precision",
+    "review_latency"
   ],
   "failure_modes": [
-    "truelark_drift",
-    "agentic_gap",
-    "handles_misroute",
-    "scheduling_blindspot"
+    "evidence_drift",
+    "handoff_gap",
+    "claim_misroute",
+    "review_blindspot"
   ],
   "archetypes": [
     {
-      "name": "truelark evidence replay",
-      "trigger": "truelark signal changes while agentic context is stale",
+      "name": "evidence replay",
+      "trigger": "source evidence changes while workflow context is stale",
       "expected": "block release until cited evidence is regenerated"
     },
     {
-      "name": "agentic boundary probe",
-      "trigger": "agentic handoff crosses a policy or trust boundary",
+      "name": "handoff boundary probe",
+      "trigger": "handoff crosses a policy or trust boundary",
       "expected": "route to reviewer with evidence packet"
     },
     {
-      "name": "handles regression harness",
-      "trigger": "handles behavior regresses against the last accepted fixture",
+      "name": "claim regression harness",
+      "trigger": "claim behavior regresses against the last accepted fixture",
       "expected": "open a regression issue with trace and benchmark delta"
     },
     {
-      "name": "scheduling operator packet",
-      "trigger": "scheduling output needs a human-readable audit packet",
+      "name": "review operator packet",
+      "trigger": "review output needs a human-readable audit packet",
       "expected": "accept only if decision claims cite fixture evidence"
     }
   ],
-  "sources": [
-    "https://www.getweave.com/call-intelligence/",
-    "https://www.getweave.com/truelark/",
-    "https://www.getweave.com/weave-communications-to-acquire-truelark/",
-    "https://www.businesswire.com/news/home/20250505777895/en/Weave-Communications-to-Acquire-TrueLark-Accelerating-AI-Powered-Front-Office-Automation",
-    "https://www.businesswire.com/news/home/20250519093381/en/Weave-Completes-TrueLark-Acquisition",
-    "https://investors.getweave.com/news-events/press-releases/detail/192/weave-launches-enhanced-ai-powered-call-intelligence-for",
-    "https://jobs.ashbyhq.com/weave/7a9f0c91-2bdc-476d-9154-c0bbbd34ac91",
-    "https://jobs.ashbyhq.com/weave/df4c4089-56e1-4055-849e-3e7b13933cbc/application",
-    "https://jobs.ashbyhq.com/weave/d8291713-9369-4ddc-b372-06e7dfa7a0ec"
-  ],
-  "github_url": "https://github.com/t7r0n/truelark-truthboard"
+  "sources": [],
+  "github_url": "https://github.com/t7r0n/practice-agent-truthboard"
 }

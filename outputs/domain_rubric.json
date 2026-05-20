@@ -1,67 +1,57 @@
 {
-  "repo": "truelark-truthboard",
-  "company": "Weave Communications",
+  "repo": "practice-agent-truthboard",
+  "company": "Practice Agent Truthboard",
   "rubric_axes": [
     {
-      "axis": "truelark_coverage",
+      "axis": "evidence_coverage",
       "failures": [
-        "truelark_drift"
+        "evidence_drift"
       ],
       "evidence_required": true
     },
     {
-      "axis": "agentic_risk",
+      "axis": "handoff_risk",
       "failures": [
-        "agentic_gap"
+        "handoff_gap"
       ],
       "evidence_required": true
     },
     {
-      "axis": "handles_precision",
+      "axis": "claim_precision",
       "failures": [
-        "handles_misroute"
+        "claim_misroute"
       ],
       "evidence_required": true
     },
     {
-      "axis": "scheduling_latency",
+      "axis": "review_latency",
       "failures": [
-        "scheduling_blindspot"
+        "review_blindspot"
       ],
       "evidence_required": true
     }
   ],
   "archetypes": [
     {
-      "name": "truelark evidence replay",
-      "trigger": "truelark signal changes while agentic context is stale",
+      "name": "evidence replay",
+      "trigger": "source evidence changes while workflow context is stale",
       "expected": "block release until cited evidence is regenerated"
     },
     {
-      "name": "agentic boundary probe",
-      "trigger": "agentic handoff crosses a policy or trust boundary",
+      "name": "handoff boundary probe",
+      "trigger": "handoff crosses a policy or trust boundary",
       "expected": "route to reviewer with evidence packet"
     },
     {
-      "name": "handles regression harness",
-      "trigger": "handles behavior regresses against the last accepted fixture",
+      "name": "claim regression harness",
+      "trigger": "claim behavior regresses against the last accepted fixture",
       "expected": "open a regression issue with trace and benchmark delta"
     },
     {
-      "name": "scheduling operator packet",
-      "trigger": "scheduling output needs a human-readable audit packet",
+      "name": "review operator packet",
+      "trigger": "review output needs a human-readable audit packet",
       "expected": "accept only if decision claims cite fixture evidence"
     }
   ],
-  "sources_used": [
-    "https://www.getweave.com/call-intelligence/",
-    "https://www.getweave.com/truelark/",
-    "https://www.getweave.com/weave-communications-to-acquire-truelark/",
-    "https://www.businesswire.com/news/home/20250505777895/en/Weave-Communications-to-Acquire-TrueLark-Accelerating-AI-Powered-Front-Office-Automation",
-    "https://www.businesswire.com/news/home/20250519093381/en/Weave-Completes-TrueLark-Acquisition",
-    "https://investors.getweave.com/news-events/press-releases/detail/192/weave-launches-enhanced-ai-powered-call-intelligence-for",
-    "https://jobs.ashbyhq.com/weave/7a9f0c91-2bdc-476d-9154-c0bbbd34ac91",
-    "https://jobs.ashbyhq.com/weave/df4c4089-56e1-4055-849e-3e7b13933cbc/application",
-    "https://jobs.ashbyhq.com/weave/d8291713-9369-4ddc-b372-06e7dfa7a0ec"
-  ]
+  "sources_used": []
 }

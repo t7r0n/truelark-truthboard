@@ -89,7 +89,7 @@ wheels = [
 ]
 
 [[package]]
-name = "truelark-truthboard"
+name = "practice-agent-truthboard"
 version = "0.1.0"
 source = { editable = "." }
 
